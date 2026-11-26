@@ -4,7 +4,7 @@ from pathlib import Path
 from difflib import SequenceMatcher
 import Module.input as vld
 from helper.waktu import time
-from helper.kolom import pilih_k
+from helper.kolom import pilih_k, pilih_ubah, dict_
 
 file_dir =Path(
     "/storage/emulated/0/proyek data kajatan/Service"
@@ -53,34 +53,6 @@ class Simpan:
              nama =hsl[0]
              print(f"{nama.nama:<10} | {nama.alamat:<10} | {nama.gula} | {nama.beras} | {nama.uang:<10} | {nama.dll}")
            
-           
-           
-       
-
-          
-         
-           
-
-       
-       
-         
-          
-     
-             
-                 
-                
-          
-       
-          
-               
-              
-   def hapus(self,data_hapus: str) -> None:
-       for L in self.data_base:
-           if L.nama ==data_hapus:
-              L.status =False
-              print(f"data milik {data_hapus} berhasil di hapus")
-              return
-       print(f"data {data_hapus} tidak di temukan")
        
    def veref_(self,username: str) -> bool:
        if len(self.data_base) ==0:
@@ -101,35 +73,11 @@ class Simpan:
        if acept:
           print("data berhasil di simpan")
       
-       
-   def tampilkan(self):
-       if len(self.data_base) ==0:
-          print("data masih kosong")
-          return
-       for z in self.data_base:
-           if z.status:
-              print(f"{z.nama:<10} | {z.alamat:<10} | {z.gula} | {z.beras} | {z.uang} | {z.dll:<10}")
 
 def pesan(nilai):
     if nilai == 0:
        print("selamat datang di program python saya ;)")
-  
-def pilihan():
-    print("1.gula")
-    print("2.beras")
-    print("3.uang")
-    print("4.alamat")
-    print("5.dll")
-    print("6.nama")
-def dict_n():
-    return {
-      "1":"gula",
-      "2":"beras",
-      "3":"uang",
-      "4":"alamat",
-      "5":"dll",
-      "6":"nama"
-    }
+
 
 sb =Simpan()
 if __name__=="__main__":
@@ -166,11 +114,11 @@ if __name__=="__main__":
            if not sb.veref_(name_):
               continue
            else:
-              pilihan()
+              pilih_ubah()
               condisi =vld.pilih_2()
-              dict_ =dict_n()
-              if condisi in dict_:
-                 isi_attr =dict_[condisi]
+              dict_s =dict_()
+              if condisi in dict_s:
+                 isi_attr =dict_s[condisi]
                  nilai_news =vld.pertanyaan_7()
                  data_s.update(name_,isi_attr,nilai_news)
               else:
@@ -185,18 +133,4 @@ if __name__=="__main__":
            nilai_pesan += 1
            
              
-        
-     
-   
-        
-      
-        
-        
-          
-           
-           
-        
-   
-     
-     
-    
+         

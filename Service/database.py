@@ -39,7 +39,7 @@ class Data:
        cursor.execute("""
            SELECT *, ukur(nama,?) AS skor
            FROM record
-           WHERE ukur(nama,?) <= 3
+           WHERE ukur(nama,?) <= 7
            ORDER BY skor ASC
            """,
            (nama,nama)

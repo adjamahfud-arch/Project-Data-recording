@@ -22,5 +22,11 @@
         "alamat": "Kudus",
         "waktu": "21-09 25 11 2026 Wednesday",
         "status": true
+    },
+    {
+        "nama": "Bu Tik Suyat",
+        "alamat": "Bancak",
+        "waktu": "21-15 26 11 2026 Thursday",
+        "status": true
     }
 ]
