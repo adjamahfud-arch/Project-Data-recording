@@ -1,7 +1,6 @@
 import json
 import sys
 from pathlib import Path
-from difflib import SequenceMatcher
 import Module.input as vld
 from helper.waktu import time
 from helper.kolom import pilih_k, pilih_ubah, dict_
@@ -23,37 +22,7 @@ class Simpan:
      
    def tambah(self,data):
        self.data_base.append(data)
-     
-   def skors(self,user,dta):
-       return SequenceMatcher(
-          None,
-          user,
-          dta
-          
-      ).ratio()
-         
-       
-       
-   def simple_serch(self,nama: str,trestold=0.5) -> int:
-       data_hasil =[]
-       for item in self.data_base:
-           skor =self.skors(nama,item.nama)
-
-           if item.status and skor >=trestold:
-              data_hasil.append((item,skor))
-       data_hasil.sort(key=lambda p:p[1], reverse=True)
-       return data_hasil
-     
-   def tampilkan_search(self,usernama: str) -> None:
-       hasil =self.simple_serch(usernama)
-       if not hasil:
-          print(f"tidak ada data yang cocok dengan {usernama}")
-       else:
-         for hsl in hasil:
-             nama =hsl[0]
-             print(f"{nama.nama:<10} | {nama.alamat:<10} | {nama.gula} | {nama.beras} | {nama.uang:<10} | {nama.dll}")
-           
-       
+             
    def veref_(self,username: str) -> bool:
        if len(self.data_base) ==0:
           print("data masih kosong")

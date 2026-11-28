@@ -1,5 +1,5 @@
 import sqlite3
-from rapidfuzz.distance import Levenshtein
+from rapidfuzz import fuzz
 
 class Data:
    def __init__(self):
@@ -9,7 +9,7 @@ class Data:
        self.con.create_function(
             "ukur",
             2,
-            Levenshtein.distance
+            fuzz.WRatio
        )
 
    def creat(self):
@@ -39,8 +39,8 @@ class Data:
        cursor.execute("""
            SELECT *, ukur(nama,?) AS skor
            FROM record
-           WHERE ukur(nama,?) <= 7
-           ORDER BY skor ASC
+           WHERE ukur(nama,?) >= 65
+           ORDER BY skor DESC
            """,
            (nama,nama)
        )

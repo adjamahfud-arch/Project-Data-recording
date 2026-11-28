@@ -28,5 +28,17 @@
         "alamat": "Bancak",
         "waktu": "21-15 26 11 2026 Thursday",
         "status": true
+    },
+    {
+        "nama": "Rumini",
+        "alamat": "Ngluwuk",
+        "waktu": "20-54 28 11 2026 Saturday",
+        "status": true
+    },
+    {
+        "nama": "Pe Peni",
+        "alamat": "Bancak",
+        "waktu": "20-57 28 11 2026 Saturday",
+        "status": true
     }
 ]

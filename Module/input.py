@@ -28,9 +28,11 @@ def pertanyaan_1():
                     continue
                    
                  return nama
-                 
-             except Exception as w:
-                     print(f"error:{w}")
+             except ValueError:
+                  print("nama tidak boleh ada unsur nama")
+             except Exception as ns:
+                  print(f"error:{ns}")
+
 def pertanyaan_8():
     while True:
        hapus =input("masukan data nama yang mau di hapus:").title()
