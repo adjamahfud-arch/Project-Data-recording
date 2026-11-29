@@ -6,11 +6,10 @@ def pilih():
                      print("pilihan tidak boleh kosong")
                      continue
                  if not pilih.isdigit():
-                     print("pilihan tidak boleh berupa huruf")
+                     print("pilihan tidak boleh ada unsur huruf")
                      continue
                  pilih_ =int(pilih)
                  return pilih_
-                 
                  
              except Exception as a:
                           print(f"eror:{a}")
@@ -20,16 +19,16 @@ def pertanyaan_1():
        while True:
              try:
                  nama =input("masukan nama:").strip().title()
-                 if nama.isdigit():
-                     print("nama tidak boleh ada unsur huruf")
-                     continue
+               
+                 if not nama.replace(" ","").isalpha():
+                     print("nama tidak boleh ada unsur angka")
+                     continue   
                  if nama =="":
                     print("data tidak boleh kosong!")
                     continue
-                   
+                 
                  return nama
-             except ValueError:
-                  print("nama tidak boleh ada unsur nama")
+            
              except Exception as ns:
                   print(f"error:{ns}")
 
@@ -48,7 +47,7 @@ def pilih_2():
          if pilih_2 =="":
             print("data tidak boleh kosong")
             continue
-         if pilih_2.isalpha():
+         if not pilih_2.isdigit():
             print("pilihan wajib menggunakan angka")
             continue
          return pilih_2
@@ -79,25 +78,23 @@ def pertanyaan_6():
       
 def pertanyaan_5():
        while True:
-             try:
-                 uang =input("masukan jumlah uang:").strip()
+         try:
+           uang =input("masukan jumlah uang:").strip()
                      
-                 if uang.isalpha():
-                     print("tidak boleh huruf harus berupa angka!")
-                     continue
-                     
-                 uang_ =int(uang) if uang !="" else 0
-                 return uang_
-                  
-             except Exception as e:
-                          print(f"error:{e}")
+           uang_ =int(uang) if uang !="" else 0
+           return uang_
+         except ValueError:
+              print("harus di isi dengan  angka")
+              continue
+         except Exception as e:
+               print(f"error:{e}")
                                   
 def pertanyaan_4():
     while True:
        try:
          beras =input("jumlah beras:").strip()
-         if beras.isalpha():
-            print("pilihan harus berupa huruf")
+         if not beras.replace(" ", "").isdigit():
+            print("pilihan harus berupa angka")
             continue
          beras_ =int(beras) if beras !="" else 0
          return beras_
@@ -111,7 +108,7 @@ def pertanyaan_3():
   while True:
     try:
       gula =input("jumlah gula:").strip()
-      if gula.isalpha():
+      if not gula.isdigit():
          print("input tidak boleh huruf")
          continue
       gula1 =int(gula) if gula !="" else 0
@@ -141,10 +138,10 @@ def pertanyaan_2():
        
                     
                    
-                  
+
                   
 if __name__ =="__main__":
-   pertanyaan_8()
+   pertanyaan_5()
            
               
            
