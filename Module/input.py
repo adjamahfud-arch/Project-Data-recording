@@ -93,28 +93,27 @@ def pertanyaan_4():
     while True:
        try:
          beras =input("jumlah beras:").strip()
-         if not beras.replace(" ", "").isdigit():
-            print("pilihan harus berupa angka")
-            continue
+        
          beras_ =int(beras) if beras !="" else 0
          return beras_
-         
-         
+       except ValueError:
+            print("harus di isi dengan angka")
+            continue
        except Exception as l:
-              print(f"eror:{l}")
+            print(f"eror:{l}")
           
                           
 def pertanyaan_3():
   while True:
     try:
       gula =input("jumlah gula:").strip()
-      if not gula.isdigit():
-         print("input tidak boleh huruf")
-         continue
+    
       gula1 =int(gula) if gula !="" else 0
       return gula1
-         
-        
+      
+    except ValueError:
+         print("harus di isi dengan angka")
+         continue
     except Exception as e:
            print(f"error:{e}")
                            
@@ -141,7 +140,7 @@ def pertanyaan_2():
 
                   
 if __name__ =="__main__":
-   pertanyaan_5()
+   pilih_2()
            
               
            
