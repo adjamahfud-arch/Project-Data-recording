@@ -1,10 +1,14 @@
 def pilih_k():
+    print("-" * 42)
+    print("Pilihlah fungsi di bawah ini")
+    print("-" * 42)
     print("1.tambah nama")
     print("2.tampilkan data")
     print("3.keluar")
     print("4.update data")
     print("5.hapus data")
     print("6.cari data")
+    print("-" * 42)
 
 def pilih_ubah():
     print("pilih mana data yang mau di ubah")
@@ -24,4 +28,3 @@ def dict_():
        "5":"uang",
        "6":"dll"
     }
-  

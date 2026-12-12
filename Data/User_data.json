@@ -46,5 +46,11 @@
         "alamat": "Ksbs0So",
         "waktu": "21-10 30 11 2026 Monday",
         "status": true
+    },
+    {
+        "nama": "De Nur",
+        "alamat": "Bancak",
+        "waktu": "21-02 12 12 2026 Saturday",
+        "status": true
     }
 ]

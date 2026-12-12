@@ -47,6 +47,9 @@ def pesan(nilai):
     if nilai == 0:
        print("selamat datang di program python saya ;)")
 
+def collom(value):
+    if value ==0:
+       pilih_k()
 
 sb =Simpan()
 if __name__=="__main__":
@@ -54,7 +57,7 @@ if __name__=="__main__":
    nilai_pesan = 0
    while True:
       pesan(nilai_pesan)
-      pilih_k()
+      collom(nilai_pesan)
       pilih_ =vld.pilih()
       if pilih_ ==1:
          nama_ =vld.pertanyaan_1()
